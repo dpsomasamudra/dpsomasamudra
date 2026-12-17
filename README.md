@@ -142,8 +142,6 @@ I enjoy solving real-world problems through technology and continuously learning
 
 ## 🚀 Software Development Intern – ISRO LEOS
 
-**Feb 2026 – May 2026**
-
 - Developed a Python desktop application for satellite camera control.
 - Built dual-mode support for simulation and real hardware environments.
 - Implemented subprocess management and IPC communication.
@@ -154,7 +152,6 @@ I enjoy solving real-world problems through technology and continuously learning
 
 ## 🚀 Software Engineering Intern – Dyashin Technosoft Pvt Ltd
 
-**Jun 2025 – Jul 2025**
 
 - Developed Python applications for data processing and analytics.
 - Built data validation and preprocessing pipelines.
